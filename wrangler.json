@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "missware",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "dfe4f1f4-50c9-4956-b8fd-436e87a32c39",
+			"database_name": "mc-users-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
